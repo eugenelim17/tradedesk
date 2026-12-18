@@ -1,0 +1,11 @@
+/data/
+/reports/
+.venv/
+.env*
+*.sqlite3*
+*.parquet
+*.csv
+*.db
+__pycache__/
+*.py[cod]
+.DS_Store
